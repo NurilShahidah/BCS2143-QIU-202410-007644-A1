@@ -1,0 +1,46 @@
+name: Autonomous Agent Run
+on:
+  schedule:
+    - cron: '17 */12 * * *'    # every 12 hours at minute 17 (UTC), 08:17 and 20:17 Malaysia time
+  workflow_dispatch:            # manual run for testing and the demonstration
+
+permissions:
+  contents: write               # commit memory files back
+  issues: write                 # open alert issues
+
+concurrency:
+  group: agent-run
+  cancel-in-progress: false
+
+jobs:
+  run-agent:
+    # Skip this job in the lecturer's starter repo only. Student copies have a
+    # different repo name, so the agent still runs normally for them.
+    # REMINDER: this also skips manual (workflow_dispatch) runs in this repo.
+    # To test the agent here yourself, delete the line below or comment it out
+    # first, then restore it before students copy the repo.
+    if: github.repository != 'siewkienmah/BCS2044_BCS2143_BME4123_AI_1126_A1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run agent
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}       # lets alerts.py open issues
+        run: python src/main.py
+      - name: Commit updated memory
+        if: always()                                 # keep run_log.csv even after a failed run
+        run: |
+          git config user.name "agent-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data CHANGELOG.md
+          git diff --cached --quiet && exit 0
+          git commit -m "chore(agent): scheduled update"
+          git pull --rebase
+          git push

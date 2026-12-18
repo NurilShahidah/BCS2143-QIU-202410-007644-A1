@@ -1,0 +1,455 @@
+{
+  "observed_at": "2026-12-04T09:00:00+08:00",
+  "books": [
+    {
+      "title": "Python for Curious Engineers",
+      "author": "Aisha Rahman",
+      "topic": "Python Programming",
+      "price_myr": 89.9,
+      "rating": 5,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/python-for-curious-engineers.html"
+    },
+    {
+      "title": "Clean Python in Practice",
+      "author": "Daniel Ong",
+      "topic": "Python Programming",
+      "price_myr": 64.5,
+      "rating": 4,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/clean-python-in-practice.html"
+    },
+    {
+      "title": "Python Data Structures Explained",
+      "author": "Mei Ling Tan",
+      "topic": "Python Programming",
+      "price_myr": 45.0,
+      "rating": 4,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/python-data-structures-explained.html"
+    },
+    {
+      "title": "From C to Python in Ten Days",
+      "author": "Ravi Kumar",
+      "topic": "Python Programming",
+      "price_myr": 38.9,
+      "rating": 3,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/from-c-to-python-in-ten-days.html"
+    },
+    {
+      "title": "Pythonic Patterns",
+      "author": "Sofia Marques",
+      "topic": "Python Programming",
+      "price_myr": 72.0,
+      "rating": 5,
+      "in_stock": false,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/pythonic-patterns.html"
+    },
+    {
+      "title": "Beginner's Python Workbook",
+      "author": "Hafiz Ismail",
+      "topic": "Python Programming",
+      "price_myr": 29.9,
+      "rating": 2,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/beginner-s-python-workbook.html"
+    },
+    {
+      "title": "Testing Python Code",
+      "author": "Grace Lim",
+      "topic": "Python Programming",
+      "price_myr": 55.0,
+      "rating": 4,
+      "in_stock": false,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/testing-python-code.html"
+    },
+    {
+      "title": "NumPy and Pandas Field Guide",
+      "author": "Kenji Sato",
+      "topic": "Python Programming",
+      "price_myr": 79.9,
+      "rating": 4,
+      "in_stock": false,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/numpy-and-pandas-field-guide.html"
+    },
+    {
+      "title": "Python Scripting for Labs",
+      "author": "Nurul Huda",
+      "topic": "Python Programming",
+      "price_myr": 33.5,
+      "rating": 3,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/python-scripting-for-labs.html"
+    },
+    {
+      "title": "Advanced Python Internals",
+      "author": "Daniel Ong",
+      "topic": "Python Programming",
+      "price_myr": 112.0,
+      "rating": 5,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/advanced-python-internals.html"
+    },
+    {
+      "title": "Search Algorithms Illustrated",
+      "author": "Kenji Sato",
+      "topic": "Search and Optimisation",
+      "price_myr": 68.0,
+      "rating": 5,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/search-algorithms-illustrated.html"
+    },
+    {
+      "title": "Heuristics That Work",
+      "author": "Priya Nair",
+      "topic": "Search and Optimisation",
+      "price_myr": 52.9,
+      "rating": 4,
+      "in_stock": false,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/heuristics-that-work.html"
+    },
+    {
+      "title": "Constraint Satisfaction by Example",
+      "author": "Aisha Rahman",
+      "topic": "Search and Optimisation",
+      "price_myr": 84.5,
+      "rating": 5,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/constraint-satisfaction-by-example.html"
+    },
+    {
+      "title": "Local Search and Annealing",
+      "author": "Thomas Weber",
+      "topic": "Search and Optimisation",
+      "price_myr": 47.5,
+      "rating": 4,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/local-search-and-annealing.html"
+    },
+    {
+      "title": "Graphs, Paths and Puzzles",
+      "author": "Lina Chua",
+      "topic": "Search and Optimisation",
+      "price_myr": 36.0,
+      "rating": 3,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/graphs-paths-and-puzzles.html"
+    },
+    {
+      "title": "Optimisation for Engineers",
+      "author": "Marco Rossi",
+      "topic": "Search and Optimisation",
+      "price_myr": 95.0,
+      "rating": 4,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/optimisation-for-engineers.html"
+    },
+    {
+      "title": "A* in the Real World",
+      "author": "Priya Nair",
+      "topic": "Search and Optimisation",
+      "price_myr": 58.0,
+      "rating": 4,
+      "in_stock": false,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/a-in-the-real-world.html"
+    },
+    {
+      "title": "Games and Adversarial Search",
+      "author": "Hafiz Ismail",
+      "topic": "Search and Optimisation",
+      "price_myr": 42.0,
+      "rating": 3,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/games-and-adversarial-search.html"
+    },
+    {
+      "title": "Introductory Search Notes",
+      "author": "Wei Jie Koh",
+      "topic": "Search and Optimisation",
+      "price_myr": 24.9,
+      "rating": 2,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/introductory-search-notes.html"
+    },
+    {
+      "title": "Planning and Scheduling Methods",
+      "author": "Thomas Weber",
+      "topic": "Search and Optimisation",
+      "price_myr": 76.0,
+      "rating": 5,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/planning-and-scheduling-methods.html"
+    },
+    {
+      "title": "Logic for Computer Scientists",
+      "author": "Mei Ling Tan",
+      "topic": "Logic and Knowledge",
+      "price_myr": 74.0,
+      "rating": 5,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/logic-for-computer-scientists.html"
+    },
+    {
+      "title": "Knowledge Representation Basics",
+      "author": "Farah Aziz",
+      "topic": "Logic and Knowledge",
+      "price_myr": 49.9,
+      "rating": 4,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/knowledge-representation-basics.html"
+    },
+    {
+      "title": "Propositional and First-Order Logic",
+      "author": "Marco Rossi",
+      "topic": "Logic and Knowledge",
+      "price_myr": 66.0,
+      "rating": 4,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/propositional-and-first-order-logic.html"
+    },
+    {
+      "title": "Semantic Networks and Frames",
+      "author": "Lina Chua",
+      "topic": "Logic and Knowledge",
+      "price_myr": 39.9,
+      "rating": 3,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/semantic-networks-and-frames.html"
+    },
+    {
+      "title": "Reasoning Agents",
+      "author": "Sofia Marques",
+      "topic": "Logic and Knowledge",
+      "price_myr": 88.0,
+      "rating": 5,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/reasoning-agents.html"
+    },
+    {
+      "title": "Inference Step by Step",
+      "author": "Ravi Kumar",
+      "topic": "Logic and Knowledge",
+      "price_myr": 44.5,
+      "rating": 4,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/inference-step-by-step.html"
+    },
+    {
+      "title": "Ontologies in Practice",
+      "author": "Farah Aziz",
+      "topic": "Logic and Knowledge",
+      "price_myr": 81.0,
+      "rating": 4,
+      "in_stock": false,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/ontologies-in-practice.html"
+    },
+    {
+      "title": "Logic Puzzles for Programmers",
+      "author": "Wei Jie Koh",
+      "topic": "Logic and Knowledge",
+      "price_myr": 27.5,
+      "rating": 2,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/logic-puzzles-for-programmers.html"
+    },
+    {
+      "title": "Automated Planning Primer",
+      "author": "Grace Lim",
+      "topic": "Logic and Knowledge",
+      "price_myr": 53.0,
+      "rating": 3,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/automated-planning-primer.html"
+    },
+    {
+      "title": "Rules, Facts and Frames",
+      "author": "Ahmad Zaki",
+      "topic": "Logic and Knowledge",
+      "price_myr": 35.0,
+      "rating": 3,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/rules-facts-and-frames.html"
+    },
+    {
+      "title": "Machine Learning from Scratch",
+      "author": "Priya Nair",
+      "topic": "Machine Learning",
+      "price_myr": 98.0,
+      "rating": 5,
+      "in_stock": false,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/machine-learning-from-scratch.html"
+    },
+    {
+      "title": "Practical Feature Engineering",
+      "author": "Ahmad Zaki",
+      "topic": "Machine Learning",
+      "price_myr": 61.0,
+      "rating": 4,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/practical-feature-engineering.html"
+    },
+    {
+      "title": "Supervised Learning Essentials",
+      "author": "Thomas Weber",
+      "topic": "Machine Learning",
+      "price_myr": 57.5,
+      "rating": 4,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/supervised-learning-essentials.html"
+    },
+    {
+      "title": "Model Evaluation Done Right",
+      "author": "Grace Lim",
+      "topic": "Machine Learning",
+      "price_myr": 48.0,
+      "rating": 4,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/model-evaluation-done-right.html"
+    },
+    {
+      "title": "Clustering and Unsupervised Methods",
+      "author": "Nurul Huda",
+      "topic": "Machine Learning",
+      "price_myr": 43.9,
+      "rating": 3,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/clustering-and-unsupervised-methods.html"
+    },
+    {
+      "title": "Deep Learning Foundations",
+      "author": "Kenji Sato",
+      "topic": "Machine Learning",
+      "price_myr": 118.0,
+      "rating": 5,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/deep-learning-foundations.html"
+    },
+    {
+      "title": "Reinforcement Learning Overview",
+      "author": "Lina Chua",
+      "topic": "Machine Learning",
+      "price_myr": 69.9,
+      "rating": 4,
+      "in_stock": false,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/reinforcement-learning-overview.html"
+    },
+    {
+      "title": "ML Pipelines for Beginners",
+      "author": "Hafiz Ismail",
+      "topic": "Machine Learning",
+      "price_myr": 34.0,
+      "rating": 3,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/ml-pipelines-for-beginners.html"
+    },
+    {
+      "title": "Statistics for Machine Learning",
+      "author": "Mei Ling Tan",
+      "topic": "Machine Learning",
+      "price_myr": 82.5,
+      "rating": 5,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/statistics-for-machine-learning.html"
+    },
+    {
+      "title": "Quick ML Recipes",
+      "author": "Wei Jie Koh",
+      "topic": "Machine Learning",
+      "price_myr": 26.0,
+      "rating": 2,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/quick-ml-recipes.html"
+    },
+    {
+      "title": "Responsible AI in Practice",
+      "author": "Farah Aziz",
+      "topic": "AI Ethics",
+      "price_myr": 58.0,
+      "rating": 5,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/responsible-ai-in-practice.html"
+    },
+    {
+      "title": "Bias, Fairness and Data",
+      "author": "Sofia Marques",
+      "topic": "AI Ethics",
+      "price_myr": 46.0,
+      "rating": 4,
+      "in_stock": false,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/bias-fairness-and-data.html"
+    },
+    {
+      "title": "AI Governance Handbook",
+      "author": "Marco Rossi",
+      "topic": "AI Ethics",
+      "price_myr": 86.0,
+      "rating": 5,
+      "in_stock": false,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/ai-governance-handbook.html"
+    },
+    {
+      "title": "Privacy by Design",
+      "author": "Daniel Ong",
+      "topic": "AI Ethics",
+      "price_myr": 39.0,
+      "rating": 4,
+      "in_stock": false,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/privacy-by-design.html"
+    },
+    {
+      "title": "Ethics for Engineers",
+      "author": "Ahmad Zaki",
+      "topic": "AI Ethics",
+      "price_myr": 31.5,
+      "rating": 3,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/ethics-for-engineers.html"
+    },
+    {
+      "title": "Explainable AI Primer",
+      "author": "Nurul Huda",
+      "topic": "AI Ethics",
+      "price_myr": 52.0,
+      "rating": 4,
+      "in_stock": false,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/explainable-ai-primer.html"
+    },
+    {
+      "title": "Hallucination and Trust",
+      "author": "Ravi Kumar",
+      "topic": "AI Ethics",
+      "price_myr": 44.0,
+      "rating": 3,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/hallucination-and-trust.html"
+    },
+    {
+      "title": "Short Notes on AI Ethics",
+      "author": "Wei Jie Koh",
+      "topic": "AI Ethics",
+      "price_myr": 22.0,
+      "rating": 2,
+      "in_stock": false,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/short-notes-on-ai-ethics.html"
+    },
+    {
+      "title": "Agents in Python",
+      "author": "Omar Farouk",
+      "topic": "Python Programming",
+      "price_myr": 41.0,
+      "rating": 4,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/agents-in-python.html"
+    },
+    {
+      "title": "Ethical Data Science",
+      "author": "Daniel Ong",
+      "topic": "AI Ethics",
+      "price_myr": 37.5,
+      "rating": 5,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/ethical-data-science.html"
+    }
+  ]
+}
