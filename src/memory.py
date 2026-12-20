@@ -40,57 +40,159 @@ def plan_to_dict(plan: Plan) -> dict:
 
 # ----------------------------------------------------------------- TODO
 def load_latest() -> Snapshot | None:
-    """TODO: return the snapshot in data/latest.json, or None on the first run."""
-    raise NotImplementedError
+    """Return the latest snapshot, or None on the first run."""
+    if not LATEST.exists():
+        return None
 
+    with LATEST.open("r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    return Snapshot.model_validate(data)
 
 def is_plausible(previous: Snapshot | None, new: Snapshot) -> bool:
-    """TODO: your sanity check on a new percept (Task 6). Return False to reject it."""
-    raise NotImplementedError
+    if previous is None:
+        return True
 
+    old_count = len(previous.books)
+    new_count = len(new.books)
+
+    if new_count < old_count * 0.5:
+        return False
+
+    return True
 
 def diff(old: Snapshot | None, new: Snapshot) -> list[Change]:
-    """TODO: compare two snapshots, matching books by URL.
+    if old is None:
+        return []
 
-    Return one Change per difference, using the kinds in model.CHANGE_KINDS.
-    A book can have two changes (for example a price drop and a stock change).
-    Return an empty list when old is None.
-    """
-    raise NotImplementedError
+    changes = []
 
+    old_books = {book.url: book for book in old.books}
+    new_books = {book.url: book for book in new.books}
+
+    for url, book in new_books.items():
+        if url not in old_books:
+            changes.append(Change("NEW_LISTING", url, book.title))
+
+    for url, book in old_books.items():
+        if url not in new_books:
+            changes.append(Change("REMOVED", url, book.title))
+
+    for url in old_books:
+        if url not in new_books:
+            continue
+
+        old_book = old_books[url]
+        new_book = new_books[url]
+
+        if new_book.price_myr < old_book.price_myr:
+            changes.append(Change(
+                "PRICE_DROP",
+                url,
+                f"{old_book.price_myr:.2f} -> {new_book.price_myr:.2f}"
+            ))
+
+        elif new_book.price_myr > old_book.price_myr:
+            changes.append(Change(
+                "PRICE_RISE",
+                url,
+                f"{old_book.price_myr:.2f} -> {new_book.price_myr:.2f}"
+            ))
+
+        if old_book.in_stock != new_book.in_stock:
+            old_stock = "in_stock" if old_book.in_stock else "out_of_stock"
+            new_stock = "in_stock" if new_book.in_stock else "out_of_stock"
+
+            changes.append(Change(
+                "STOCK_CHANGE",
+                url,
+                f"{old_stock} -> {new_stock}"
+            ))
+
+    return changes
 
 def save_snapshot(snapshot: Snapshot, run_at: datetime) -> None:
-    """TODO: write data/latest.json, and a new file data/history/YYYY-MM-DDTHHMMSS.json named by run_at.
-    Never overwrite an existing history file."""
-    raise NotImplementedError
+    DATA.mkdir(parents=True, exist_ok=True)
+    HISTORY.mkdir(parents=True, exist_ok=True)
+
+    content = snapshot.model_dump_json(indent=2)
+
+    LATEST.write_text(content, encoding="utf-8")
+
+    filename = run_at.strftime("%Y-%m-%dT%H%M%S") + ".json"
+    history_file = HISTORY / filename
+
+    if not history_file.exists():
+        history_file.write_text(content, encoding="utf-8")
 
 
 def load_plan() -> dict | None:
-    """TODO: return the dict saved in data/plan.json, or None on the first run."""
-    raise NotImplementedError
+    if not PLAN.exists():
+        return None
+
+    with PLAN.open("r", encoding="utf-8") as f:
+        return json.load(f)
 
 
 def save_plan(plan: Plan) -> None:
-    """TODO: write plan_to_dict(plan) to data/plan.json."""
-    raise NotImplementedError
+    DATA.mkdir(parents=True, exist_ok=True)
+
+    with PLAN.open("w", encoding="utf-8") as f:
+        json.dump(plan_to_dict(plan), f, indent=2)
 
 
 def compare_plans(old: dict | None, new: Plan) -> str:
-    """TODO: return "infeasible" if the new plan is infeasible, "changed" if the chosen books differ
-    from the old plan (or there was no old plan), otherwise "unchanged"."""
-    raise NotImplementedError
+    if not new.feasible:
+        return "infeasible"
+
+    if old is None:
+        return "changed"
+
+    new_chosen = [book.url for book in new.chosen]
+
+    if old["chosen"] != new_chosen:
+        return "changed"
+
+    return "unchanged"
 
 
-def append_changelog(run_at: datetime, changes: list[Change], plan: Plan, plan_status: str, why: str) -> None:
-    """TODO: add a new entry at the top of CHANGELOG.md (newest first), in this exact format:
+def append_changelog(
+    run_at: datetime,
+    changes: list[Change],
+    plan: Plan,
+    plan_status: str,
+    why: str
+) -> None:
 
-    ## 2026-12-11T08:17:05+08:00
-    - PRICE_RISE | https://.../books/ml-pipelines-for-beginners.html | 34.00 -> 36.50
-    - STOCK_CHANGE | https://.../books/graphs-paths-and-puzzles.html | in_stock -> out_of_stock
-    - PLAN_CHANGED | rating 20 | RM 229.40 | <why: your explanation of why the list changed>
-    or, when infeasible:
-    - PLAN_INFEASIBLE | C2: no book in stock for Logic and Knowledge
+    lines = [f"## {run_at.isoformat(timespec='seconds')}"]
 
-    Keep the first line of the file, "# CHANGELOG", at the top.
-    """
-    raise NotImplementedError
+    for change in changes:
+        lines.append(
+            f"- {change.kind} | {change.url} | {change.detail}"
+        )
+
+    if plan_status == "infeasible":
+        lines.append(f"- PLAN_INFEASIBLE | {plan.reason}")
+
+    elif plan_status == "changed":
+        lines.append(
+            f"- PLAN_CHANGED | rating {plan.total_rating} | "
+            f"RM {plan.total_price:.2f} | {why}"
+        )
+
+    existing = ""
+
+    if CHANGELOG.exists():
+        existing = CHANGELOG.read_text(encoding="utf-8")
+
+        if existing.startswith("# CHANGELOG"):
+            existing = existing[len("# CHANGELOG"):].strip()
+
+    entry = "\n".join(lines)
+
+    content = "# CHANGELOG\n\n" + entry + "\n\n"
+
+    if existing:
+        content += existing + "\n"
+
+    CHANGELOG.write_text(content, encoding="utf-8")
