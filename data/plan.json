@@ -1,12 +1,12 @@
 {
   "feasible": true,
   "total_rating": 21,
-  "total_price": 243.0,
+  "total_price": 233.9,
   "chosen": [
-    "https://siewkienmah.github.io/qiu-ai-bookstore/books/python-data-structures-explained.html",
+    "https://siewkienmah.github.io/qiu-ai-bookstore/books/pythonic-patterns.html",
     "https://siewkienmah.github.io/qiu-ai-bookstore/books/local-search-and-annealing.html",
     "https://siewkienmah.github.io/qiu-ai-bookstore/books/inference-step-by-step.html",
-    "https://siewkienmah.github.io/qiu-ai-bookstore/books/model-evaluation-done-right.html",
+    "https://siewkienmah.github.io/qiu-ai-bookstore/books/ml-pipelines-for-beginners.html",
     "https://siewkienmah.github.io/qiu-ai-bookstore/books/responsible-ai-in-practice.html"
   ],
   "reason": ""

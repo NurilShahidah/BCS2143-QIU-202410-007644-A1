@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-10T09:00:00+08:00",
+  "observed_at": "2026-12-24T08:00:00+08:00",
   "books": [
     {
       "title": "Python for Curious Engineers",
@@ -41,7 +41,7 @@
       "title": "Pythonic Patterns",
       "author": "Sofia Marques",
       "topic": "Python Programming",
-      "price_myr": 72.0,
+      "price_myr": 49.9,
       "rating": 5,
       "in_stock": true,
       "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/pythonic-patterns.html"
@@ -104,7 +104,7 @@
       "title": "Heuristics That Work",
       "author": "Priya Nair",
       "topic": "Search and Optimisation",
-      "price_myr": 52.9,
+      "price_myr": 47.9,
       "rating": 4,
       "in_stock": true,
       "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/heuristics-that-work.html"
@@ -304,7 +304,7 @@
       "topic": "Machine Learning",
       "price_myr": 48.0,
       "rating": 4,
-      "in_stock": true,
+      "in_stock": false,
       "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/model-evaluation-done-right.html"
     },
     {
@@ -392,7 +392,7 @@
       "title": "Privacy by Design",
       "author": "Daniel Ong",
       "topic": "AI Ethics",
-      "price_myr": 39.0,
+      "price_myr": 44.0,
       "rating": 4,
       "in_stock": true,
       "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/privacy-by-design.html"
