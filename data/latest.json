@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-24T08:00:00+08:00",
+  "observed_at": "2026-12-26T08:00:00+08:00",
   "books": [
     {
       "title": "Python for Curious Engineers",
@@ -47,21 +47,12 @@
       "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/pythonic-patterns.html"
     },
     {
-      "title": "Beginner's Python Workbook",
-      "author": "Hafiz Ismail",
-      "topic": "Python Programming",
-      "price_myr": 29.9,
-      "rating": 2,
-      "in_stock": true,
-      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/beginner-s-python-workbook.html"
-    },
-    {
       "title": "Testing Python Code",
       "author": "Grace Lim",
       "topic": "Python Programming",
       "price_myr": 55.0,
       "rating": 4,
-      "in_stock": false,
+      "in_stock": true,
       "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/testing-python-code.html"
     },
     {
@@ -432,6 +423,24 @@
       "rating": 2,
       "in_stock": true,
       "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/short-notes-on-ai-ethics.html"
+    },
+    {
+      "title": "Neural Search Strategies",
+      "author": "Hannah Lee",
+      "topic": "Search and Optimisation",
+      "price_myr": 51.0,
+      "rating": 5,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/neural-search-strategies.html"
+    },
+    {
+      "title": "Python Testing Quick Start",
+      "author": "Omar Farouk",
+      "topic": "Python Programming",
+      "price_myr": 30.0,
+      "rating": 3,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/python-testing-quick-start.html"
     }
   ]
 }

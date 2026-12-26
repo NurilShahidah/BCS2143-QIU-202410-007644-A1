@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-26T14:10:15+08:00
+- NEW_LISTING | https://siewkienmah.github.io/qiu-ai-bookstore/books/neural-search-strategies.html | Neural Search Strategies
+- NEW_LISTING | https://siewkienmah.github.io/qiu-ai-bookstore/books/python-testing-quick-start.html | Python Testing Quick Start
+- REMOVED | https://siewkienmah.github.io/qiu-ai-bookstore/books/beginner-s-python-workbook.html | Beginner's Python Workbook
+- STOCK_CHANGE | https://siewkienmah.github.io/qiu-ai-bookstore/books/testing-python-code.html | out_of_stock -> in_stock
+- PLAN_CHANGED | rating 22 | RM 237.40 | Replanning selected a different reading list under the current constraints and objective. Removed: https://siewkienmah.github.io/qiu-ai-bookstore/books/local-search-and-annealing.html. Added: https://siewkienmah.github.io/qiu-ai-bookstore/books/neural-search-strategies.html.
+
 ## 2026-12-24T14:21:12+08:00
 - PRICE_DROP | https://siewkienmah.github.io/qiu-ai-bookstore/books/pythonic-patterns.html | 72.00 -> 49.90
 - PRICE_DROP | https://siewkienmah.github.io/qiu-ai-bookstore/books/heuristics-that-work.html | 52.90 -> 47.90
