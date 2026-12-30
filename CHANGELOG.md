@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## 2026-12-30T14:46:53+08:00
+- PRICE_RISE | https://siewkienmah.github.io/qiu-ai-bookstore/books/search-algorithms-illustrated.html | 68.00 -> 74.00
+- STOCK_CHANGE | https://siewkienmah.github.io/qiu-ai-bookstore/books/responsible-ai-in-practice.html | in_stock -> out_of_stock
+- STOCK_CHANGE | https://siewkienmah.github.io/qiu-ai-bookstore/books/bias-fairness-and-data.html | in_stock -> out_of_stock
+- STOCK_CHANGE | https://siewkienmah.github.io/qiu-ai-bookstore/books/ai-governance-handbook.html | in_stock -> out_of_stock
+- STOCK_CHANGE | https://siewkienmah.github.io/qiu-ai-bookstore/books/privacy-by-design.html | in_stock -> out_of_stock
+- STOCK_CHANGE | https://siewkienmah.github.io/qiu-ai-bookstore/books/ethics-for-engineers.html | in_stock -> out_of_stock
+- STOCK_CHANGE | https://siewkienmah.github.io/qiu-ai-bookstore/books/hallucination-and-trust.html | in_stock -> out_of_stock
+- PLAN_INFEASIBLE | C3: no in-stock book rated 3 or more for AI Ethics
+
 ## 2026-12-26T14:10:15+08:00
 - NEW_LISTING | https://siewkienmah.github.io/qiu-ai-bookstore/books/neural-search-strategies.html | Neural Search Strategies
 - NEW_LISTING | https://siewkienmah.github.io/qiu-ai-bookstore/books/python-testing-quick-start.html | Python Testing Quick Start
