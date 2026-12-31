@@ -1,7 +1,7 @@
 
 """planner.py: solves the reading-list CSP."""
-
 from decimal import Decimal
+from random import Random
 from model import (
     TOPICS,
     DEFAULT_BUDGET,
@@ -25,8 +25,7 @@ def solve(
         return solve_improved(books, budget)
 
     if method == "local":
-        raise NotImplementedError("Optional: local search")
-
+        return solve_local(books, budget)
     raise ValueError(f"Unknown method: {method}")
 
 
@@ -397,5 +396,171 @@ def solve_improved(books: list[Book], budget: float) -> Plan:
         chosen=best_chosen,
         total_rating=best_rating,
         total_price=round(float(best_price), 2),
+        nodes_expanded=nodes_expanded
+    )
+
+# =========================================================
+# LOCAL SEARCH SOLVER
+# Hill climbing with random restarts
+# =========================================================
+
+def solve_local(books: list[Book], budget: float) -> Plan:
+
+    original_domains = {
+        topic: [
+            book for book in books
+            if book.topic == topic
+        ]
+        for topic in TOPICS
+    }
+
+    reason = check_domains(original_domains)
+
+    if reason:
+        return Plan(feasible=False, reason=reason)
+
+    # Node consistency: remove unsuitable books.
+    domains = {
+        topic: [
+            book for book in original_domains[topic]
+            if book.in_stock
+            and book.rating >= MIN_RATING
+        ]
+        for topic in TOPICS
+    }
+
+    rng = Random(42)
+    restarts = 5
+    budget_limit = money(budget)
+
+    nodes_expanded = 0
+    best_chosen = None
+
+    def total_cost(chosen):
+        return sum(
+            money(book.price_myr) for book in chosen
+        )
+
+    def utility(chosen):
+        # Higher rating first, lower price second.
+        return (
+            sum(book.rating for book in chosen),
+            -total_cost(chosen)
+        )
+
+    def is_valid(chosen):
+
+        if total_cost(chosen) > budget_limit:
+            return False
+
+        authors = {book.author for book in chosen}
+
+        if len(authors) != len(chosen):
+            return False
+
+        expensive_count = sum(
+            book.price_myr > EXPENSIVE_PRICE
+            for book in chosen
+        )
+
+        if expensive_count > 1:
+            return False
+
+        return True
+
+    def initial_list(index, chosen):
+        """Find a feasible starting list in random order."""
+
+        nonlocal nodes_expanded
+
+        if index == len(TOPICS):
+            return chosen.copy()
+
+        candidates = domains[TOPICS[index]].copy()
+        rng.shuffle(candidates)
+
+        for book in candidates:
+
+            nodes_expanded += 1
+
+            candidate = chosen + [book]
+
+            if not is_valid(candidate):
+                continue
+
+            result = initial_list(
+                index + 1,
+                candidate
+            )
+
+            if result is not None:
+                return result
+
+        return None
+
+    # Perform hill climbing from different starting lists.
+    for _ in range(restarts):
+
+        current = initial_list(0, [])
+
+        if current is None:
+
+            return Plan(
+                feasible=False,
+                nodes_expanded=nodes_expanded,
+                reason=explain_infeasibility(
+                    original_domains, budget
+                )
+            )
+
+        while True:
+
+            best_neighbor = current
+            best_score = utility(current)
+
+            # Replace one book at a time.
+            for index, topic in enumerate(TOPICS):
+
+                for book in domains[topic]:
+
+                    if book == current[index]:
+                        continue
+
+                    nodes_expanded += 1
+
+                    neighbor = current.copy()
+                    neighbor[index] = book
+
+                    if not is_valid(neighbor):
+                        continue
+
+                    score = utility(neighbor)
+
+                    if score > best_score:
+                        best_neighbor = neighbor
+                        best_score = score
+
+            # Stop when no better neighbor exists.
+            if best_neighbor is current:
+                break
+
+            current = best_neighbor
+
+        # Keep the best result across all restarts.
+        if (
+            best_chosen is None
+            or utility(current) > utility(best_chosen)
+        ):
+            best_chosen = current.copy()
+
+    return Plan(
+        feasible=True,
+        chosen=best_chosen,
+        total_rating=sum(
+            book.rating for book in best_chosen
+        ),
+        total_price=round(
+            float(total_cost(best_chosen)), 2
+        ),
         nodes_expanded=nodes_expanded
     )
