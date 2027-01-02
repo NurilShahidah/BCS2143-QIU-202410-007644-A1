@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-30T08:00:00+08:00",
+  "observed_at": "2027-01-02T08:00:00+08:00",
   "books": [
     {
       "title": "Python for Curious Engineers",
@@ -212,7 +212,7 @@
       "title": "Reasoning Agents",
       "author": "Sofia Marques",
       "topic": "Logic and Knowledge",
-      "price_myr": 88.0,
+      "price_myr": 79.0,
       "rating": 5,
       "in_stock": true,
       "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/reasoning-agents.html"
@@ -338,7 +338,7 @@
       "title": "Statistics for Machine Learning",
       "author": "Mei Ling Tan",
       "topic": "Machine Learning",
-      "price_myr": 82.5,
+      "price_myr": 69.0,
       "rating": 5,
       "in_stock": true,
       "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/statistics-for-machine-learning.html"
@@ -367,7 +367,7 @@
       "topic": "AI Ethics",
       "price_myr": 46.0,
       "rating": 4,
-      "in_stock": false,
+      "in_stock": true,
       "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/bias-fairness-and-data.html"
     },
     {
@@ -394,7 +394,7 @@
       "topic": "AI Ethics",
       "price_myr": 31.5,
       "rating": 3,
-      "in_stock": false,
+      "in_stock": true,
       "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/ethics-for-engineers.html"
     },
     {
@@ -441,6 +441,15 @@
       "rating": 3,
       "in_stock": true,
       "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/python-testing-quick-start.html"
+    },
+    {
+      "title": "Fair Machine Learning",
+      "author": "Hannah Lee",
+      "topic": "AI Ethics",
+      "price_myr": 49.5,
+      "rating": 5,
+      "in_stock": true,
+      "url": "https://siewkienmah.github.io/qiu-ai-bookstore/books/fair-machine-learning.html"
     }
   ]
 }

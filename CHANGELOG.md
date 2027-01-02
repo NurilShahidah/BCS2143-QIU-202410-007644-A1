@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2027-01-02T14:42:35+08:00
+- NEW_LISTING | https://siewkienmah.github.io/qiu-ai-bookstore/books/fair-machine-learning.html | Fair Machine Learning
+- PRICE_DROP | https://siewkienmah.github.io/qiu-ai-bookstore/books/reasoning-agents.html | 88.00 -> 79.00
+- PRICE_DROP | https://siewkienmah.github.io/qiu-ai-bookstore/books/statistics-for-machine-learning.html | 82.50 -> 69.00
+- STOCK_CHANGE | https://siewkienmah.github.io/qiu-ai-bookstore/books/bias-fairness-and-data.html | out_of_stock -> in_stock
+- STOCK_CHANGE | https://siewkienmah.github.io/qiu-ai-bookstore/books/ethics-for-engineers.html | out_of_stock -> in_stock
+- PLAN_CHANGED | rating 22 | RM 245.90 | A feasible reading list is now available.
+
 ## 2026-12-30T14:46:53+08:00
 - PRICE_RISE | https://siewkienmah.github.io/qiu-ai-bookstore/books/search-algorithms-illustrated.html | 68.00 -> 74.00
 - STOCK_CHANGE | https://siewkienmah.github.io/qiu-ai-bookstore/books/responsible-ai-in-practice.html | in_stock -> out_of_stock

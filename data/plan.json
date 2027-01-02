@@ -1,7 +1,13 @@
 {
-  "feasible": false,
-  "total_rating": 0,
-  "total_price": 0.0,
-  "chosen": [],
-  "reason": "C3: no in-stock book rated 3 or more for AI Ethics"
+  "feasible": true,
+  "total_rating": 22,
+  "total_price": 245.9,
+  "chosen": [
+    "https://siewkienmah.github.io/qiu-ai-bookstore/books/pythonic-patterns.html",
+    "https://siewkienmah.github.io/qiu-ai-bookstore/books/neural-search-strategies.html",
+    "https://siewkienmah.github.io/qiu-ai-bookstore/books/inference-step-by-step.html",
+    "https://siewkienmah.github.io/qiu-ai-bookstore/books/statistics-for-machine-learning.html",
+    "https://siewkienmah.github.io/qiu-ai-bookstore/books/ethics-for-engineers.html"
+  ],
+  "reason": ""
 }
